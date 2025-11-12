@@ -1,0 +1,38 @@
+.event{
+    background: url(image/Rectangle\ 5.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    height: 70vh;
+}
+
+
+
+.content{
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 70vh;
+    width: 100%;
+    padding-top: 150px;
+}
+.ps-5{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+
+}
+.dac{
+    background: rgba(62, 60, 60, 1);
+color: white;
+font-weight: bold;
+margin-top: 30px;
+position: relative;
+}
+.small{
+    font-size:10px;
+    padding-bottom: 100px;
+}
